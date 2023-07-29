@@ -1,9 +1,9 @@
-For start, include `pouria.php`
+For start, use `Pouria` class
 ```php
-require "src/pouria.php";
+use Arjomand\PouriaValid\Pouria;
 ```
 
-And use `Pouria` class and pass `$_REQUEST`, `$_POST`, `$_GET` or any array to constructor
+And create new instance of `Pouria` class and pass `$_REQUEST`, `$_POST`, `$_GET` or any array to constructor
 ```php
 $pouria = new Pouria($_REQUEST);
 ```
