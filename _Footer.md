@@ -1,1 +1,1 @@
-1. [Installation]()
+1. [Installation](https://github.com/mohammadali-arjomand/pouria-valid/wiki/Installation)
