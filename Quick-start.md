@@ -20,7 +20,7 @@ $pouria->conditions([
 ```
 In this example, `name` is required, minimum length is 5 and maximum length is 16 characters
 
-For check to conditions is `true` or `false` use `check` property, like ...
+For check to conditions is `true` or `false`, use `check` property, like ...
 ```php
 echo $pouria->check ? "Name is valid" : "Name is invalid";
 ```
