@@ -1,3 +1,3 @@
 <div align="center">
-**MIT License, Copyright (c) 2023 MohammadAli Arjomand**
+<b>MIT License, Copyright (c) 2023 MohammadAli Arjomand**</b>
 </div>
