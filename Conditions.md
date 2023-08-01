@@ -40,3 +40,9 @@ RegEx          | `regex=/[A-Za-z]+/` | Field must match by this regex
 E-Mail         | `email`             | Field must be email
 Phone          | `phone`             | Field must be phone number
 Number         | `number`            | Field must be a number (integer or float)
+
+# `Only` Method
+You can register a many fields, if another fields was exists, user get an error
+```php
+$pouria->only(["username", "password"]);
+```
