@@ -42,6 +42,8 @@ Phone          | `phone`             | Field must be phone number
 Number         | `number`            | Field must be a number (integer or float)
 
 # `Only` Method
+> **NOTICE** This method is just avalable in `v1.3.1` or higher
+
 You can register a many fields, if another fields was exists, user get an error
 ```php
 $pouria->only(["username", "password"]);
